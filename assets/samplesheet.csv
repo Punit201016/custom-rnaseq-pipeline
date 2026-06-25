@@ -1,0 +1,7 @@
+sample,fastq_1,fastq_2,strandedness,md5_manifest
+ERR2019709,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019709_1.fastq.gz,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019709_2.fastq.gz,auto,/home/punit/rnaseq/custom-rnaseq-pipeline/assets/manifests/ERR2019709.md5
+ERR2019710,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019710_1.fastq.gz,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019710_2.fastq.gz,auto,/home/punit/rnaseq/custom-rnaseq-pipeline/assets/manifests/ERR2019710.md5
+ERR2019711,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019711_1.fastq.gz,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019711_2.fastq.gz,auto,/home/punit/rnaseq/custom-rnaseq-pipeline/assets/manifests/ERR2019711.md5
+ERR2019713,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019713_1.fastq.gz,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019713_2.fastq.gz,auto,/home/punit/rnaseq/custom-rnaseq-pipeline/assets/manifests/ERR2019713.md5
+ERR2019714,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019714_1.fastq.gz,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019714_2.fastq.gz,auto,/home/punit/rnaseq/custom-rnaseq-pipeline/assets/manifests/ERR2019714.md5
+ERR2019715,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019715_1.fastq.gz,/mnt/synology/pdac/fastq/PRJEB25595_RNA_seq/subset/ERR2019715_2.fastq.gz,auto,/home/punit/rnaseq/custom-rnaseq-pipeline/assets/manifests/ERR2019715.md5

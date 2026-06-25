@@ -1,0 +1,42 @@
+# Nextflow working directory and cache
+work/
+.nextflow/
+.nextflow.log*
+.nextflow.pid
+
+# Pipeline outputs (don't commit results)
+results/
+test_results/
+output/
+
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Singularity images (large binaries)
+*.sif
+*.img
+
+# Timeline / trace reports (generated per run)
+pipeline_info/
+
+# Conda environments
+.conda/

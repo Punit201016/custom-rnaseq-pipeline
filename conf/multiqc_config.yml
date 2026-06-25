@@ -1,0 +1,55 @@
+title: "Custom RNA-seq Pipeline QC Report"
+subtitle: "MD5-validated · Trim Galore · STAR · featureCounts"
+intro_text: "Samples marked FAIL in the MD5 section were excluded before trimming and alignment."
+
+report_section_order:
+  md5_checksum:
+    order: -1000
+  fastqc_raw:
+    order: -900
+  fastqc_trimmed:
+    order: -800
+  trim_galore:
+    order: -700
+  star:
+    order: -600
+  featurecounts:
+    order: -500
+
+sp:
+  md5_checksum:
+    fn: "*.md5_check.txt"
+
+custom_data:
+  md5_checksum:
+    id: "md5_checksum"
+    section_name: "MD5 Checksum Validation"
+    description: "Per-file MD5 comparison against supplied manifest. FAIL/MISSING samples are excluded from all downstream steps."
+    plot_type: "table"
+    pconfig:
+      id: "md5_table"
+      title: "MD5 results"
+      sortRows: false
+    headers:
+      EXPECTED:
+        title: "Expected MD5"
+      COMPUTED:
+        title: "Computed MD5"
+      STATUS:
+        title: "Status"
+        cond_formatting_rules:
+          pass: [{s_eq: "OK"}]
+          fail: [{s_eq: "FAIL"}]
+          warn: [{s_eq: "MISSING"}]
+        cond_formatting_colours:
+          - pass: "#5cb85c"
+          - fail: "#d9534f"
+          - warn: "#f0ad4e"
+
+fn_clean_exts:
+  - ".md5_check"
+  - "_R1"
+  - "_R2"
+  - "_001"
+
+max_table_rows: 1000
